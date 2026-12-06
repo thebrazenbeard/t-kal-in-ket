@@ -1,8 +1,6 @@
 """Demonstrate mechanics only; no genuine multi-model review is performed."""
 from .core import Case, Review, Challenge
 
-import utils.transport
-import utils.session
 def main():
     case = Case("demo-001", "The changed procedure lowers error rate on held-out tasks.",
                 "Held-out error rate is unchanged or higher.", "demonstrator")
