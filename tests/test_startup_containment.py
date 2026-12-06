@@ -21,7 +21,7 @@ class StartupContainmentTests(unittest.TestCase):
         workspace = ROOT / ".vscode"
         settings = json.loads((workspace / "settings.json").read_text(encoding="utf-8"))
         tasks = json.loads((workspace / "tasks.json").read_text(encoding="utf-8"))
-        self.assertNotIn("task.allowAutomaticTasks", settings)
+        self.assertEqual(settings.get("task.allowAutomaticTasks"), "off")
         self.assertNotIn("tasks", settings)
         self.assertFalse(has_folder_open(tasks))
         self.assertEqual(tasks["tasks"], [])

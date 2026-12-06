@@ -9,3 +9,5 @@ __pycache__/
 private_cases/
 node_modules
 config.bat
+.env
+.env.*
